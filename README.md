@@ -1,4 +1,4 @@
-# PDF-TO-DOCX 📝➡️📄
+# PDF-TO-DOCX 
 
 **PDF dosyalarınızı hızlı ve kolay bir şekilde DOCX formatına dönüştürün!**
 
